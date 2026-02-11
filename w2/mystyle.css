@@ -1,0 +1,17 @@
+body {
+background-color: rgb(175, 227, 243);
+}
+h1 {
+color: rgb(235, 149, 192);
+margin-left: 20px;
+}
+
+p{
+    color: rgb(52, 66, 57);
+margin-left: 100px;
+}
+
+th{
+color: rgb(52, 66, 57);
+margin-left: 20px;
+}

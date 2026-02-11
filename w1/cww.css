@@ -1,0 +1,27 @@
+body {
+background-color: rgb(175, 227, 243);
+}
+h1,h2 {
+color: rgb(250, 96, 173);
+margin-left: 800px;
+}
+
+p{
+    color: rgb(52, 66, 57);
+margin-left: 800px;
+}
+
+img{
+color: rgb(52, 66, 57);
+margin-left: 800px;
+}
+
+table{
+    color: rgb(52, 66, 57);
+margin-left: 20px;
+}
+
+tr{
+color: rgb(0, 26, 255);
+margin-left: 20px;
+}

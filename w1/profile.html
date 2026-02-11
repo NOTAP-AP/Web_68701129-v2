@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+    <style>
+    body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+        }
+
+        .profile {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .profile img {
+            width: 200px;
+            border-radius: 10px;
+            border: 3px solid #3498db;
+        }
+
+        .profile-info p {
+            margin: 6px 0;
+            font-size: 16px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th {
+            background-color: #3498db;
+            color: #ffffff;
+            padding: 10px;
+        }
+
+        table td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        table tr:hover {
+            background-color: #eaf2ff;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    
+    <h2>ประวัติส่วนตัว</h2>
+    <div class="profile">
+    <img src="nn.jfif" width="400"> <br><br>
+
+   <div class="profile-info">
+            <p><strong>ชื่อ-นามสกุล:</strong> อัฐพล พุ่มสงวน</p>
+            <p><strong>ชื่อเล่น:</strong> น็อต</p>
+            <p><strong>สาขาวิชา:</strong> เทคโนโลยีสารสนเทศและการสื่อสาร</p>
+            <p><strong>คณะ:</strong> เทคโนโลยีสารสนเทศ</p>
+            <p><strong>สถาบัน:</strong> มหาวิทยาลัยศรีปทุม วิทยาเขตชลบุรี</p>
+        </div>
+    </div>
+
+    <h2>แสดงข้อมูลนักศึกษา</h2>> <br>
+    <table border="1">
+    <tr>
+        <th>รหัสนักศึกษา</th>
+        <th>ชื่อ-นามสกุล</th>
+        <th>ชื่อเล่น</th>
+        <th>คณะ</th>
+        <th>ภาพ</th>
+    </tr>
+    <tr>
+        <td>68712375</p>
+        <td>ฐาปกรณ์ เมืองพงษา</p>
+        <td>นิก</p>
+        <td>เทคโนโลยีสารสนเทศ</p>
+        <td><img src="niggru.jpg" width="200"> </td>
+       
+    </tr>
+    <tr>
+        <td>68708100</p>
+        <td>ปิติภัทร ชูวงศ์</p>
+        <td>พีเจ</p>
+        <td>เทคโนโลยีสารสนเทศ</p>
+        <td><img src="hg.jfif" width="200"> </td>
+       
+    </tr>
+    <tr>
+        <td>68701996</p>
+        <td>ธนเดช เหมือนมี</p>
+        <td>ตัง</p>
+        <td>เทคโนโลยีสารสนเทศ</p>
+        <td><img src="tung.png" width="200"> </td>
+    </tr>
+</table>
+<style>
+form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 80;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+input[type=Reset] {
+  width: 80;
+  background-color: hsl(0, 100%, 52%);
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+</style>
+<form action="/action_page.php">
+  <label for="fname">รหัสนักศึกษา</label>
+  <input type="text" id="fname" name="รหัสนักศึกษา" placeholder="รหัสนักศึกษา.."required>
+
+  <label for="lname">ชื่อ</label>
+  <input type="text" id="lname" name="ชื่อ" placeholder="ชื่อ.."required>
+
+  <label for="lname">นามสกุล</label>
+  <input type="text" id="lname" name="นามสกุล" placeholder="นามสกุล.."required>
+
+  <label for="lname">ชื่อเล่น</label>
+  <input type="text" id="lname" name="ชื่อเล่น" placeholder="ชื่อเล่น.."required>
+
+  <label>คณะ</label>
+  <select id="country" name="country">
+    <option value="australia">เทคโนโลยีสารสนเทศ</option>
+    <option value="canada">บัญชี</option>
+    <option value="usa">บริหารธุรกิจ</option>
+  </select>
+  <label>วันเกิด</label>
+  <input type="date" id=" tdate" name="tdate">
+  <label>รูปภาพ</label>
+  <input type="file" id="file" name="file">
+  
+  ><br><input type="submit" value="Submit">
+   <input type="reset" value="Cancel">
+</form>
+
+</html>
+</div>
+</table>
+</body>
+</html>
